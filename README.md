@@ -1,5 +1,7 @@
 # Pitch Classifier
 
+**[Try the live app](https://cade-pitch-classifier.streamlit.app)**
+
 Predicts a pitch's type from its velocity, spin, movement and release point.
 
 - **83% accuracy** (0.74 macro F1) on pitchers the model never saw in training
